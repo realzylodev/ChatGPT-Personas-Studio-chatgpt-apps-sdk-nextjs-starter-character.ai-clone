@@ -1,6 +1,7 @@
 # ChatGPT Apps SDK Next.js Starter
 
 chat-gpt-personas-studio-chatgpt-ap.vercel.app
+
 Paste this in the CHATGPT APP INTEGRATION MCP LINK and get talking !
 
 A minimal Next.js application demonstrating how to build an [OpenAI Apps SDK](https://developers.openai.com/apps-sdk) compatible MCP server with widget rendering in ChatGPT.
