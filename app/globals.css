@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* ChatGPT Design System Colors - Light Theme (defaults) */
+  --chatgpt-primary: #10a37f;
+  --chatgpt-primary-hover: #0d8f6b;
+  --chatgpt-primary-light: #e6f7f1;
+  
+  --chatgpt-bg-primary: #ffffff;
+  --chatgpt-bg-secondary: #f7f7f8;
+  --chatgpt-bg-tertiary: #ececf1;
+  
+  --chatgpt-text-primary: #2d333a;
+  --chatgpt-text-secondary: #6e7681;
+  --chatgpt-text-tertiary: #8e8ea0;
+  
+  --chatgpt-border-light: #e5e5e5;
+  --chatgpt-border-medium: #d1d5db;
+  --chatgpt-border-strong: #9ca3af;
+  
+  --chatgpt-success: #10a37f;
+  --chatgpt-warning: #ff8c00;
+  --chatgpt-error: #ef4444;
+  --chatgpt-info: #3b82f6;
+  
+  --chatgpt-hover: #f3f4f6;
+  --chatgpt-active: #e5e7eb;
+  --chatgpt-focus: #3b82f6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* ChatGPT Design System Integration */
+  --color-chatgpt-primary: var(--chatgpt-primary);
+  --color-chatgpt-bg-primary: var(--chatgpt-bg-primary);
+  --color-chatgpt-text-primary: var(--chatgpt-text-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    
+    /* ChatGPT Design System Colors - Dark Theme */
+    --chatgpt-primary: #19c37d;
+    --chatgpt-primary-hover: #15a86b;
+    --chatgpt-primary-light: #1a2f2a;
+    
+    --chatgpt-bg-primary: #212121;
+    --chatgpt-bg-secondary: #2f2f2f;
+    --chatgpt-bg-tertiary: #404040;
+    
+    --chatgpt-text-primary: #ececf1;
+    --chatgpt-text-secondary: #c5c5d2;
+    --chatgpt-text-tertiary: #8e8ea0;
+    
+    --chatgpt-border-light: #4d4d4f;
+    --chatgpt-border-medium: #565869;
+    --chatgpt-border-strong: #6f7681;
+    
+    --chatgpt-success: #19c37d;
+    --chatgpt-warning: #ff8c00;
+    --chatgpt-error: #ff6b6b;
+    --chatgpt-info: #60a5fa;
+    
+    --chatgpt-hover: #374151;
+    --chatgpt-active: #4b5563;
+    --chatgpt-focus: #60a5fa;
+  }
+}
+
+/* Theme-specific body classes */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.theme-light {
+  color-scheme: light;
+}
+
+.theme-dark {
+  color-scheme: dark;
+}
+
+/* Line clamp utility for text truncation */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Custom slider styles for PersonaBuilder */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: var(--chatgpt-primary);
+  cursor: pointer;
+  border: 2px solid var(--chatgpt-bg-primary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slider::-webkit-slider-thumb:hover {
+  background: var(--chatgpt-primary-hover);
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+.slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: var(--chatgpt-primary);
+  cursor: pointer;
+  border: 2px solid var(--chatgpt-bg-primary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slider::-moz-range-thumb:hover {
+  background: var(--chatgpt-primary-hover);
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
